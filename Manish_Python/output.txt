@@ -1,0 +1,10 @@
+This is a new file created using Python.
+It contains multiple lines of text.
+This line is appended to the existing file.
+Appending another line to the file.
+First line
+Second line
+Third line
+First line
+Second line
+Third line

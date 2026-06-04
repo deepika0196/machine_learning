@@ -1,0 +1,10 @@
+2026-04-04 10:26:34,410 - context_logger - DEBUG - This is a debug message - test_func - 27
+2026-04-04 10:26:34,410 - context_logger - INFO - This is an info message - test_func - 28
+2026-04-04 10:26:34,410 - context_logger - WARNING - This is a warning message - test_func - 29
+2026-04-04 10:26:34,410 - context_logger - ERROR - This is an error message - test_func - 30
+2026-04-04 10:26:34,410 - context_logger - CRITICAL - This is a critical message - test_func - 31
+2026-04-04 10:26:40,492 - context_logger - DEBUG - This is a debug message - test_func - 27
+2026-04-04 10:26:40,492 - context_logger - INFO - This is an info message - test_func - 28
+2026-04-04 10:26:40,505 - context_logger - WARNING - This is a warning message - test_func - 29
+2026-04-04 10:26:40,505 - context_logger - ERROR - This is an error message - test_func - 30
+2026-04-04 10:26:40,505 - context_logger - CRITICAL - This is a critical message - test_func - 31

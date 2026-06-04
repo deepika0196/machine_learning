@@ -1,0 +1,1 @@
+from logistic_regres_titanic import X,y
